@@ -57,5 +57,9 @@ Topic: **Soccer**
   * Video records Fouls to show the fans a better angle
   * [Ref camera](https://cdn3.sportngin.com/attachments/photo/0f24-196395643/RefCam_Website_Mind_Map__11_x_8.5_in__large.png)
 ## Part B: possible future technology
-* Idea
-  * Detail
+* Fully automatic offside 
+  * It does offside check automatically
+  * Does not need Human to verify
+  * Would be used in all games
+  * Would help speed VAR process
+  * Would show the fans
