@@ -14,7 +14,7 @@ Doing all of this helped me improve my google searching skills and comparing and
 ## How to google
 From doing all the googling i have improved this skill that I talked about in my previous blog which really helped me speed up the process of looking for websites while also helping me find accurate and useful information.
 ## Compare and Contrast
-
+When I was organizing my [content.md]( I was comparing the things I had research to see how I could organize it. I ended up having it organized in software and hardware as two of the things I researched was Hardware and another two were software. 
 ## EDP 
 I am in step 2 of EDP (engineering design process) which is the stage of brainstorming ideas. I am brainstorming the technology used in the futbol world already to further see what I could make that is different and solves a different problem or makes current technology even better.
 
