@@ -1,9 +1,9 @@
 # Content
 Topic: **Soccer**
 
-## Overview/Introduction/Context
-* Text
-* Text
+## Context
+* Technology has changed the way Soccer is played at a professional level, It has gave the audience a way to watch a game while not in the stadium, Helped referee the game, and helped players train.
+  
 
 ## Existing Technology
 
