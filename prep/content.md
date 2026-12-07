@@ -4,6 +4,7 @@ Topic: **Soccer**
 ## Context
 * Technology has changed the way Soccer is played at a professional level, It has gave the audience a way to watch a game while not in the stadium, Helped referee the game, and helped players train.
 * Technology has also impacted the way people wanna play soccer. It has given people tools that can help them train by giving them drills, tips, and videos to watch them train.
+* This website will inform you about the existing technology and technology that can be made in the future to help change the game we all know and love in a beneficial way. 
   
 
 ## Existing Technology
