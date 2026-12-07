@@ -5,7 +5,7 @@ Topic: **Soccer**
 * Text
 * Text
 
-## Part A: existing technology
+## Existing Technology
 
 ##### Software
 * Fotmob
@@ -56,10 +56,17 @@ Topic: **Soccer**
   * New angle to see how goals are scored
   * Video records Fouls to show the fans a better angle
   * [Ref camera](https://cdn3.sportngin.com/attachments/photo/0f24-196395643/RefCam_Website_Mind_Map__11_x_8.5_in__large.png)
-## Part B: possible future technology
+## Possible Future Technology
 * Fully automatic offside 
   * It does offside check automatically
   * Does not need Human to verify
   * Would be used in all games
   * Would help speed VAR process
-  * Would show the fans
+  * Would show the fans a new camera perspective 
+* Robot referees
+   * No bias
+   * No false calls
+   *  Automatic foul calls
+   *  Calls advantages when needed
+   *  Explanation for foul called
+   *  Camera on the robot to show the audience what occurred
