@@ -11,6 +11,7 @@ For part B we had to brainstorm technologies that are not already made or used i
 To begin finalizing everything I began by sorting my research on existing technologies in certain categories. To categorize my existing technologies I reread them and looked at which ones fit with which and how. This is seen in my [content.md](https://github.com/yovanio3437/sep10-freedom-project/blob/main/prep/content.md) I ended up leaving it as Hardware and Software as my existing technologies consisted of both. Then I looked at other projects like this one [JasmineD](https://jasmined5879.github.io/sep10-freedom-project/) to see if I had enough information on all of my technologies to continue.
 
 ### Skills 
+From searching the web to see if my technologies already exist and brainstorming creatively I had improved both of these skills.
 [Previous](entry02.md) | [Next](entry04.md)
 
 [Home](../README.md)
