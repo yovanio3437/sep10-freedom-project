@@ -24,6 +24,7 @@ On EDP I am on stage 3, the brainstorming stage. In this stage I was focusing on
 
 ### Summary
 To sum it all up in this entry I began to brainstorm ideas, add them to my content.md then finalizing them to move them onto a website using skills like how to google and creative thinking.
+
 [Previous](entry02.md) | [Next](entry04.md)
 
 [Home](../README.md)
