@@ -8,8 +8,9 @@ I have began to imagine the future technologies that could be made to help socce
 For part B we had to brainstorm technologies that are not already made or used in soccer. To begin brainstorming I had took time to think and to be as creative as I could be, but also be good enough to write about and add on to. Sometimes i would brainstorm things that already exist, so I would add on and build off of that topic to ensure it was original. I then ended up with AI automatic offside calls and Robot referees.
 
 ### Finalizing 
-To begin finalizing everything I began by sorting my research on existing technologies in certain categories. To categorize my existing technologies I reread them and looked at which ones fit with which and how. I ended up leaving it as Hardware and Software as my existing technolgies consisted of both.
+To begin finalizing everything I began by sorting my research on existing technologies in certain categories. To categorize my existing technologies I reread them and looked at which ones fit with which and how. This is seen in my [content.md](https://github.com/yovanio3437/sep10-freedom-project/blob/main/prep/content.md) I ended up leaving it as Hardware and Software as my existing technologies consisted of both. Then I looked at other projects like this one [JasmineD](https://jasmined5879.github.io/sep10-freedom-project/) to see if I had enough information on all of my technologies to continue.
 
+### Skills 
 [Previous](entry02.md) | [Next](entry04.md)
 
 [Home](../README.md)
