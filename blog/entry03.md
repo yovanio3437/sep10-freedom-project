@@ -13,11 +13,17 @@ To begin finalizing everything I began by sorting my research on existing techno
 ### Skills 
 From searching the web to see if my technologies already exist and brainstorming creatively I had improved both of these skills.
 
-### How to google
+### How To Google
 From googling specific keywords I would find better information as searching up "robot referees" would lead me to fake instances of them being made and used in games. I fixed this by searching "robot referees in professional football" to find better and accurate information.
 
-### Creativity
+### Creative Thinking
 I had improve this skill by brainstorming ideas that could possibly become true in the far future or in the near future of soccer.
+
+### Engineering Design Process
+On EDP I am on stage 3, the brainstorming stage. In this stage I was focusing on imagining what could become possible while making it as creative but also useful in the near future to make a great website.
+
+### Summary
+To sum it all up in this entry I began to brainstorm ideas, add them to my content.md then finalizing them to move them onto a website using skills like how to google and creative thinking.
 [Previous](entry02.md) | [Next](entry04.md)
 
 [Home](../README.md)
