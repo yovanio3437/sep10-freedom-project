@@ -4,6 +4,9 @@
 ### Context 
 I have began to imagine the future technologies that could be made to help soccer grow and how to finalize all of our content to put it onto a website. I began by looking through all the information I had and sorting it into a way that would best categorize it.
 
+### Brainstorming
+For part B we had to brainstorm technologies that are not already made or used in soccer. To begin brainstorming I had took time to think and to be as creative as I could be, but also be good enough to write about and add on to. Sometimes i would brainstorm things that already exist, so I would add on and build off of that topic to ensure it was original. I then ended up with AI automatic offside calls and Robot referees.
+
 [Previous](entry02.md) | [Next](entry04.md)
 
 [Home](../README.md)
